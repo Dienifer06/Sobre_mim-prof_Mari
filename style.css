@@ -1,0 +1,270 @@
+
+:root {
+  --cor-primaria:#F7F06D;
+  --cor-secundaria:#ff8f00;
+  --cor-letra:#0A2F2B;
+  --fonte-secundaria: Verdana, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color:#FFF8B0;
+}
+
+
+/* Cabeçalho */
+header {
+    color:#0A2F2B;
+    padding: 20px;
+    text-align: center;
+    background-image:url("imagens/fundo.jpg");
+}
+
+header h1 {
+    margin-bottom: 10px;   
+}
+
+/* Menu */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: var(--cor-letra);
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color:#FF8A00;
+}
+
+
+
+main {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 14px;
+  border: 1px solid #4B4B4B;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.imagem_dieni {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.imagem_dieni img {
+  width: 300px;
+  border-radius: 14px;
+}
+
+h2 {
+  text-align: center;
+  color:var(--cor-letra);
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.7;      /* espaço entre linhas */
+  font-size: 18px;       /* tamanho confortável */
+  margin-bottom: 18px;  
+  text-align: justify;   
+  color: var(--cor-letra);
+}
+
+
+
+/* sessão Filmes */
+.filme section {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+.filme section h2 {
+    width: 100%;
+    text-align: center;
+    padding-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+.card {
+    width: 160px;
+    padding: 10px;
+    background-color: #FF8A00;
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+.card img {
+    width: 100%;
+    max-width: 140px;
+    border-radius: 8px;
+}
+
+
+
+
+/* sessão Series */
+
+.serie section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.serie section h2 {
+    width: 100%;
+    text-align: center;
+    padding-top: 1rem;
+    margin-bottom: 2rem;
+}
+
+.serie .card {
+    width: 160px;
+    padding:20x;
+    border-radius: 10px;
+    background-color: #ff8f00;
+    text-align: center;
+}
+
+.serie .card img {
+    width: 100%;
+    max-width: 140px;
+    border-radius: 8px;
+}
+
+
+
+/* sessão Livro */
+.livro section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.livro section h2 {
+    width: 100%;
+    text-align: center;
+    padding-top: 1rem;
+    margin-bottom: 2rem;
+}
+.livro .card {
+    width: 160px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #ff8f00;
+    text-align: center;
+}
+
+.livro .card img {
+    width: 100%;
+    max-width: 140px;
+    border-radius: 8px;
+}
+
+
+/* sessão Musica */
+.Musica section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.Musica section h2 {
+  width: 100%;
+  text-align: center;
+}
+
+/* Logo do Spotify */
+.logo-spotify img {
+  width: 120px;
+}
+
+/* cards das músicas em horizontal */
+.musica-cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.Musica .card {
+  width: 160px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #ff8f00;
+  text-align: center;
+}
+
+.card:hover {
+  background-color: #ffcc66;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transform: translateY(-5px);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+    color: #0A2F2B;
+    padding: 20px;
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+}
+
+
